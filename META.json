@@ -48,6 +48,7 @@
             "Amon2::Setup::Flavor" : "0",
             "Amon2::Web" : "0",
             "Data::Section::Simple" : "0.03",
+            "FindBin" : "1.51",
             "Plack" : "1.0054",
             "Plack::Middleware::Session" : "0",
             "Router::Simple" : "0.13",
