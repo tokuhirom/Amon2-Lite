@@ -146,6 +146,8 @@ our @EXPORT = qw//;
     $self->write_file('t/01_root.t', <<'...');
 use strict;
 use warnings;
+use FindBin;
+use lib "$FindBin::Bin/..";
 use utf8;
 use t::Util;
 use Plack::Test;

@@ -6,6 +6,7 @@ requires 'Amon2::Setup::Flavor';
 requires 'Amon2::Web';
 requires 'Amon2::Plugin::Web::CSRFDefender';
 requires 'Data::Section::Simple', '0.03';
+requires 'FindBin', '1.51';
 requires 'parent';
 requires 'Plack', '1.0054';
 requires 'Plack::Middleware::Session';
