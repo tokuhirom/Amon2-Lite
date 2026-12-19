@@ -1,4 +1,4 @@
-requires 'perl', '5.008008';
+requires 'perl', '5.024';
 
 requires 'Amon2', '3.25';
 requires 'Amon2::Config::Simple';
