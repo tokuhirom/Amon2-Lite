@@ -2,6 +2,13 @@ Revision history for Perl extension Amon2::Lite
 
 {{$NEXT}}
 
+    - Generated t/01_root.t in the Lite flavor adds the app directory to
+      @INC, so it works on Perl 5.26+ where '.' is no longer in @INC (#8)
+    - Require Plack 1.0054 and FindBin 1.51; clean up cpanfile (#8)
+    - Fix tests for Perl 5.26+ and for newer Plack::MIME (#8)
+    - Migrate from ShipIt/Module::Build to Minilla and GitHub Actions (#8)
+      (Shohei YOSHIDA)
+
 0.13 2014-08-28T09:41:58Z
 
     - Fixed deps.
