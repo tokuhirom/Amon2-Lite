@@ -55,7 +55,7 @@
             "Text::Xslate" : "2.0010",
             "Text::Xslate::Bridge::TT2Like" : "0.00010",
             "parent" : "0",
-            "perl" : "5.008008"
+            "perl" : "5.024"
          }
       },
       "test" : {
